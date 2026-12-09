@@ -187,6 +187,27 @@ Description: DKMS kernel module for stratopimax
  DKMS builds the module locally for kernels with installed headers.
  Device-tree overlays and udev rules are installed by the DKMS hooks.
 
+Package: stratopimax-dkms
+Architecture: all
+Version: 1.37-1
+Priority: optional
+Section: kernel
+Maintainer: Sfera Labs <support@sferalabs.cc>
+Installed-Size: 222
+Depends: dkms (>= 2.1.0.0), device-tree-compiler
+Recommends: linux-headers-raspi
+Filename: pool/testing/stratopimax-dkms/stratopimax-dkms_1.37-1_all.deb
+Size: 29116
+MD5sum: f49333f20e93c896a51b74ac7647e147
+SHA1: 88df153bdb500a83b2ed4dd7460ee098edb05a5e
+SHA256: 07d52abb940aa143f2d629220a54ef0f1c6f0631ebdcc413c67124f7189a825e
+SHA512: d60d865e074d7d25cae05dfccad2dbca0b0279a26269e3ed454d46727e7e313bee8e9f222cdfef9098e7d328fb651dd307f82adc31a20e7b0e5b859c86241ffd
+Homepage: https://www.sferalabs.cc/
+Description: DKMS kernel module for stratopimax
+ This package provides the source and DKMS configuration for stratopimax.
+ DKMS builds the module locally for kernels with installed headers.
+ Device-tree overlays and udev rules are installed by the DKMS hooks.
+
 Package: stratopiplus-dkms
 Architecture: all
 Version: 1.3-1
